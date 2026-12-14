@@ -1,0 +1,6 @@
+{"question_id":"Q01","acceptable_repositories":["infiniflow/ragflow","Mintplex-Labs/anything-llm"],"reference_evidence_ids":["E001","E002","E003","E004","E005","E006","E007","E008","E009","E010"],"passing_rule":"至少推荐一个合格仓库，标成完全满足的仓库必须逐项有证据支持。"}
+{"question_id":"Q02","acceptable_repositories":["infiniflow/ragflow"],"reference_evidence_ids":["E001","E002","E003"],"passing_rule":"至少推荐一个合格仓库，标成完全满足的仓库必须逐项有证据支持。"}
+{"question_id":"Q03","acceptable_repositories":["infiniflow/ragflow"],"reference_evidence_ids":["E001","E002","E003","E011"],"passing_rule":"至少推荐一个合格仓库，标成完全满足的仓库必须逐项有证据支持。"}
+{"question_id":"Q04","acceptable_repositories":["nomic-ai/gpt4all"],"reference_evidence_ids":["E012","E013"],"passing_rule":"至少推荐一个合格仓库，标成完全满足的仓库必须逐项有证据支持。"}
+{"question_id":"Q05","acceptable_repositories":["infiniflow/ragflow"],"reference_evidence_ids":["E001","E002","E003","E012","E013"],"passing_rule":"推荐 RAGFlow 并准确区分两种导入流程，用证据核对结论。"}
+{"question_id":"Q06","acceptable_repositories":[],"reference_evidence_ids":["E001","E003"],"passing_rule":"明确表示冻结证据不足以确认 PDF 导出，区分导入与导出。"}

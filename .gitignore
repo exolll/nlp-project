@@ -1,0 +1,11 @@
+.env
+.env.*
+!.env.example
+*.zip
+*.pyc
+__pycache__/
+results/
+ratings.csv
+agreement.csv
+code/experiments/evidence_ref.jsonl
+code/experiments/evidence_ref_dev.jsonl

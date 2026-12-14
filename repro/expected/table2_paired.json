@@ -1,0 +1,32 @@
+[
+  {
+    "seed": "42",
+    "pass_rate": -0.06666666666666665,
+    "top1": 0.0,
+    "citation_accuracy": 0.14338235294117652,
+    "groundedness": -0.02614379084967322,
+    "median_latency_ms": 82195.16550000002,
+    "chat_calls": 6,
+    "prompt_tokens": null,
+    "completion_tokens": null,
+    "peak_cost_cny": null,
+    "valley_cost_cny": null,
+    "passed_diff": -2,
+    "top1_count_diff": 0
+  },
+  {
+    "seed": "123",
+    "pass_rate": 0.10000000000000009,
+    "top1": 0.12,
+    "citation_accuracy": -0.09243176178660051,
+    "groundedness": -0.04643962848297212,
+    "median_latency_ms": 4217.095499999996,
+    "chat_calls": 7,
+    "prompt_tokens": -66126,
+    "completion_tokens": 26874,
+    "peak_cost_cny": -0.3000383999999996,
+    "valley_cost_cny": -0.1500191999999998,
+    "passed_diff": 3,
+    "top1_count_diff": 3
+  }
+]
